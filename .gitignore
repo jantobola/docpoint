@@ -1,0 +1,36 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local config
+*.local
+
+# Vite
+vite.config.ts.timestamp-*
+
+# Drizzle
+drizzle/meta
+
+# Docker volumes
+postgres-data
